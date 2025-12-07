@@ -1,0 +1,51 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyd
+*.pkl
+*.log
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Byte-compiled / optimized / DLL files
+*.so
+*.dylib
+*.dll
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints/
+
+# --- VSCode / IDE ---
+.vscode/
+.idea/
+*.code-workspace
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+
+# --- Data (optional) ---
+# If your telemetry CSVs are large or private, keep data out of git:
+# data/
+# Or only ignore raw:
+# data/*.csv
+
+# --- Models & artifacts ---
+models/
+*.h5
+*.hdf5
+*.pb
+*.joblib
+
+# --- Reports (optional) ---
+# If your final PDF is large, ignore it too:
+# reports/*.pdf
+
+# --- Config cache ---
+*.cache
